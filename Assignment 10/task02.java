@@ -1,0 +1,18 @@
+// Name: Vikas Gangwar
+// Student's id =BCS2026637
+// Assignment 10 - Task 3
+
+import java.util.ArrayList;
+
+public class task02 {
+    public static void main(String[] args) { 
+ArrayList<Integer> list = new ArrayList<>(); 
+list.add(10); 
+list.add(20); 
+list.add(30); 
+list.add(40); 
+System.out.println(list); 
+System.out.println("Size: " + list.size()); 
+System.out.println("Item at index 2: " + list.get(2));
+}
+}

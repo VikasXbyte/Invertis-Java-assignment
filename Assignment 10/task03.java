@@ -1,0 +1,17 @@
+// Name: Vikas Gangwar
+// Student's id =BCS2026637
+// Assignment 10 - Task 3
+import java.util.ArrayList; 
+public class task03 { 
+public static void main(String[] args) { 
+ArrayList<Integer> list = new ArrayList<>(); 
+list.add(10); 
+list.add(20); 
+list.add(30); 
+list.add(40); 
+list.set(1, 25); 
+list.remove(3); 
+System.out.println(list); 
+System.out.println("Size: " + list.size()); 
+}
+}
